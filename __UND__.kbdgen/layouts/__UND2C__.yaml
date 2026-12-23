@@ -6,6 +6,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-__UND__?channel=nightly&platform=mobile
     spellerPath: __UND2C__.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-__UND__
+    proofingTag: __UND2C__
   primary:
     layers:
       default: |
@@ -31,6 +34,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-__UND__?channel=nightly&platform=mobile
     spellerPath: __UND2C__.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-__UND__
+    proofingTag: __UND2C__
   primary:
     layers:
       default: |
