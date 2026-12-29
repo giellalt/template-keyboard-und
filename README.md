@@ -21,18 +21,22 @@ where they will become available for OS developers.
 
 ## Requirements
 
+- Bash, Autoconf, Automake 1.11 or newer, and `make`
 - [kbdgen](https://github.com/divvun/kbdgen)
+- ImageMagick with `convert` on `PATH`
 
 ## Building desktop keyboards
 
-To build desktop keyboards, do as follows:
+In a fresh Git checkout, `./autogen.sh` generates `configure`.
 
 ```sh
+./autogen.sh
 ./configure
 make
 ```
 
-For further build targets, have a look at the [Makefile](Makefile.am).
+The [Makefile](Makefile.am) runs the macOS, Windows and ChromeOS targets
+by default. It does not currently generate X11 layouts for Linux.
 
 ### Building mobile keyboards
 
@@ -47,10 +51,6 @@ Installation depends on the operating system. Here are brief instructions:
 
 - __Windows:__ run the installer package created in `build/win/`, or use the [Divvun Manager](https://divvun.org)
 - __macOS:__ run the installer package created in `build/mac/`, or use the [Divvun Manager](https://divvun.org)
-- __Linux:__ generated X11 keyboard files are found in `build/x11/`, follow
-  instructions e.g.
-  [here](https://paulguerin.medium.com/install-an-additional-keyboard-layout-on-x11-58e53aaef1e4)
-  on how to install them in the correct place
 - __iOS:__ some keyboards are in [our app](https://apps.apple.com/th/app/divvun-keyboards/id948386025).
 - __Android:__ some keyboards are in [our app](https://play.google.com/store/apps/details?id=no.uit.giella.keyboards.Sami).
 - __ChromeOS:__  some keyboards are in [our extension](https://chrome.google.com/webstore/detail/sami-keyboards/dnihbfekindancgddjehgonciaopmkbe)
